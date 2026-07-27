@@ -1,3 +1,98 @@
+# New Leaders
+
+## Historical Leaders
+
+**New Leader for Sumeria – Enmekar**  
+Leader Ability – Cuneiform  
+Monuments and Ziggurats provide +1 Culture.
+
+**New Leader for Maya – Siyah K'ak'**  
+Leader Ability – Fire of the Sky  
+Ranged units gain +1 Movement and +3 Combat Strength.
+
+**New Leader for Germany – Otto von Bismarck**  
+Leader Ability – Iron and Blood  
+All cities receive a +1 Production and +1 Gold bonus.
+
+**New Leader for America – Franklin D. Roosevelt**  
+Leader Ability – New Deal  
+Commercial Hubs and their buildings provide +3 Production and –3 Gold.  
+Farms yield –1 Food, +1 Production, and +3 Gold.  
++0.5 Production per Population.
+
+**New Leader for America – George Washington (Work in Progress)**  
+Leader Ability – Manifest Destiny  
+Melee units gain +3 Combat Strength. Cost to purchase tiles reduced by 17.76%. Trade Routes yield +3 Gold, +6 after Civil Service, and +9 after Suffrage.
+
+**New Leader for America – Thomas Jefferson (Work in Progress)**  
+Leader Ability – Friend of the People  
+Cities gain +1 Amenity. Cost to purchase tiles reduced by 18.03%. Each specialty district provides +1 Gold, and Universities provide +1 Science.
+
+**New Leader for Inca – Tupac Inca Yupanqui (Work in Progress)**  
+Leader Ability – Touch of Gold  
+Mountains and Terrace Farms yield +1 Gold after unlocking Currency, +2 after Banking, and +4 after Economics.
+
+**New Leader for America – Andrew Jackson (Work in Progress)**  
+Leader Ability – Old Hickory  
+Wounded units suffer no combat penalty and gain +3 Combat Strength. Plantations yield +1 Gold, and Banks yield +3 Gold.  
+Unique Unit – Militia  
+A unique melee unit for Andrew Jackson, replacing the Line Infantry. It has the same Combat Strength as the Line Infantry, slightly lower Production cost (base cost –300 Production), and gains +3 Combat Strength when fighting units with higher Combat Strength.
+
+---
+
+## Non‑Historical Leaders
+
+**New Leader for Canada – Lemonaide**  
+Leader Ability – Kimi & Gold:  
+Scouts gain +3 Combat Strength.  
+Tundra Plains yield +1 Production.  
+Tundra Hills yield +1 Food.  
+Tundra improvements yield +1 Gold.
+
+**New Leader for Inca – Forest·Fish**  
+Leader Ability – Food, Hammer, Gold  
+Industrial Zones provide +2 Food.  
+Commercial Hubs provide +1 Production.  
+City Centers provide +3 Gold.
+
+**New Leader for Russia – Late Huaiqiu**  
+Leader Ability – Tundra Spring Ploughing  
+Tundra tiles yield –1 Production, +1 Food, and +1 Gold.  
++0.5 Production, +0.3 Science, and +0.2 Culture per Population.
+
+---
+
+# New Leaders and New Civilizations
+
+## Historical Civilizations
+
+**Nabataean Empire – Haritha IV**  
+Leader Ability – Power of Petra  
+When founding a city within 6 tiles of the Capital (excluding the Capital itself), receive a free Builder. All non‑Capital cities outside that 6‑tile radius suffer –50% to all yields.  
+Civilization Ability – Fruit Agriculture  
+Desert tiles (not Floodplains) provide +2 Food, +2 Gold, and +1 Production.
+
+**Ayyubids – Saladin (Work in Progress)**  
+Leader Ability – Righteousness of Faith  
+All districts and buildings (including City Center and its buildings) yield +1 Faith. Heavy cavalry units gain +1 Combat Strength and can be purchased with Faith.  
+Civilization Ability – Prosperous Unity (Egypt, Arabia, Mesopotamia)  
+Start with the Eureka for Astrology. After unlocking Astrology, the Capital gains +1 to all yields.  
+Holy Sites and their buildings yield +1 Gold; Encampments and their buildings yield +1 Science; Theater Squares and their buildings yield +1 Production.  
+Unique Unit – Maryannu Chariot Archer (same as Egypt's)  
+Unique Unit – Mamluk (unique unit for Saladin with Righteousness of Faith; same as Arabia's)  
+Unique Improvement – Sphinx (unique improvement for Saladin with Righteousness of Faith; same as Egypt's)  
+Unique Improvement – Ziggurat (same as Sumeria's)
+
+---
+
+## Non‑Historical Civilizations
+
+**All‑Can‑Cultivate Civilization led by Larry**  
+Leader Ability – Alter Land  
+Gain a free Builder each time you found a city.  
+Civilization Ability – Now the Land is Good  
+Desert and Snow: +1 Food, +1 Production. Tundra and Coast: +1 Production. Plains: +1 Production. Hills: +1 Food. City Center: +1 Science, +1 Culture.
+
 # 新领袖
 
 历史领袖
