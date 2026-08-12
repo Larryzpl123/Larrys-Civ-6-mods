@@ -6,7 +6,7 @@
 Leader Ability – New Deal  
 Commercial Hubs and their buildings provide +3 Production and –3 Gold.  
 Farms yield –1 Food, +1 Production, and +3 Gold.  
-+0.5 Production per Population.
++0.5 Production per Population. <br/>
 ![FDR](FDR.png)
 
 **New Leader for Sumeria – Enmekar**  
@@ -102,7 +102,7 @@ Desert and Snow: +1 Food, +1 Production. Tundra and Coast: +1 Production. Plains
 领袖能力 - 新政   
 商业中心及其建筑提供 +3 生产力，-3 金币。      
 农场 -1 食物，+1 生产力，+3 金币。   
-每个人口提供 +0.5 生产力。   
+每个人口提供 +0.5 生产力。   <br/>
 ![fdf](fdr.png)
 
 苏美尔的新领袖 - 恩美卡   
