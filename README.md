@@ -2,6 +2,13 @@
 
 ## Historical Leaders
 
+**New Leader for America – Franklin D. Roosevelt**  
+Leader Ability – New Deal  
+Commercial Hubs and their buildings provide +3 Production and –3 Gold.  
+Farms yield –1 Food, +1 Production, and +3 Gold.  
++0.5 Production per Population.
+![FDR](FDR.png)
+
 **New Leader for Sumeria – Enmekar**  
 Leader Ability – Cuneiform  
 Monuments and Ziggurats provide +1 Culture.
@@ -13,12 +20,6 @@ Ranged units gain +1 Movement and +3 Combat Strength.
 **New Leader for Germany – Otto von Bismarck**  
 Leader Ability – Iron and Blood  
 All cities receive a +1 Production and +1 Gold bonus.
-
-**New Leader for America – Franklin D. Roosevelt**  
-Leader Ability – New Deal  
-Commercial Hubs and their buildings provide +3 Production and –3 Gold.  
-Farms yield –1 Food, +1 Production, and +3 Gold.  
-+0.5 Production per Population.
 
 **New Leader for America – George Washington (Work in Progress)**  
 Leader Ability – Manifest Destiny  
@@ -97,6 +98,13 @@ Desert and Snow: +1 Food, +1 Production. Tundra and Coast: +1 Production. Plains
 
 历史领袖
 
+美国的新领袖 - 富兰克林·德拉诺·罗斯福   
+领袖能力 - 新政   
+商业中心及其建筑提供 +3 生产力，-3 金币。      
+农场 -1 食物，+1 生产力，+3 金币。   
+每个人口提供 +0.5 生产力。   
+![fdf](fdr.png)
+
 苏美尔的新领袖 - 恩美卡   
 领袖能力 - 楔形文字   
 纪念碑，金字型神塔 +1 文化。   
@@ -108,12 +116,6 @@ Desert and Snow: +1 Food, +1 Production. Tundra and Coast: +1 Production. Plains
 德国的新领袖 - 奥托·冯·俾斯麦   
 领袖能力 - 铁血政策   
 所有城市获得 +1 生产力和 +1 金币的修正值。   
-
-美国的新领袖 - 富兰克林·德拉诺·罗斯福   
-领袖能力 - 新政   
-商业中心及其建筑提供 +3 生产力，-3 金币。      
-农场 -1 食物，+1 生产力，+3 金币。   
-每个人口提供 +0.5 生产力。   
 
 美国的新领袖 - 乔治·华盛顿 (制作中)   
 领袖能力 - 昭昭天命   
